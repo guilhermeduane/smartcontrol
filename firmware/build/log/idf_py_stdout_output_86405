@@ -1,0 +1,18 @@
+Command: ninja all
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /Users/guilhermeduane/smartcontrol/firmware/build/bootloader/esp-idf/esptool_py && /Users/guilhermeduane/.espressif/python_env/idf5.5_py3.11_env/bin/python /Users/guilhermeduane/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /Users/guilhermeduane/smartcontrol/firmware/build/bootloader/bootloader.bin
+Bootloader binary size 0x66c0 bytes. 0x940 bytes (8%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+[5/9] Linking C static library esp-idf/main/libmain.a
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+[7/9] Linking CXX executable smart-control-firmware.elf
+[8/9] Generating binary image from built executable
+esptool.py v4.11.dev2
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated /Users/guilhermeduane/smartcontrol/firmware/build/smart-control-firmware.bin
+[9/9] cd /Users/guilhermeduane/smartcontrol/firmware/build/esp-idf/esptool_py && /Users/guilhermeduane/.espressif/python_env/idf5.5_py3.11_env/bin/python /Users/guilhermeduane/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /Users/guilhermeduane/smartcontrol/firmware/build/partition_table/partition-table.bin /Users/guilhermeduane/smartcontrol/firmware/build/smart-control-firmware.bin
+smart-control-firmware.bin binary size 0xd5af0 bytes. Smallest app partition is 0x100000 bytes. 0x2a510 bytes (17%) free.

@@ -1,0 +1,2 @@
+source /Users/guilhermeduane/smartcontrol/firmware/build/gdbinit/symbols
+source /Users/guilhermeduane/smartcontrol/firmware/build/gdbinit/connect
